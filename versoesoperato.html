@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operato - Links</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            margin: 0;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+
+        /* Esconder scrollbar */
+        body::-webkit-scrollbar {
+            display: none;
+        }
+        body {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .action-button:active {
+            transform: scale(0.95);
+        }
+
+        .blur-blob {
+            filter: blur(120px);
+            pointer-events: none;
+            position: fixed;
+            z-index: 0;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="text-white min-h-screen flex flex-col items-center py-12 px-6">
+
+    <!-- Background Decorativo -->
+    <div class="blur-blob bg-blue-600/10 w-[40vw] h-[40vw] -top-[10%] -left-[10%]"></div>
+    <div class="blur-blob bg-emerald-600/10 w-[30vw] h-[30vw] top-[40%] -right-[10%]"></div>
+
+    <!-- Header / Perfil -->
+    <header class="relative z-10 flex flex-col items-center mb-12 text-center">
+        <div class="w-28 h-28 rounded-3xl border-2 border-white/10 shadow-2xl overflow-hidden mb-6 bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center">
+            <img 
+                src="https://i.imgur.com/mrVcEIL.png" 
+                alt="Logotipo Operato"
+                class="w-full h-full object-cover"
+                onerror="this.style.display='none'; document.getElementById('fallback-icon').style.display='block';"
+            >
+            <i id="fallback-icon" data-lucide="layout" class="hidden text-blue-500 w-12 h-12"></i>
+        </div>
+        <h1 class="text-3xl font-black tracking-tight mb-2 bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-400">
+            Operato
+        </h1>
+        <p class="text-slate-400 max-w-xs text-sm font-medium">
+            Soluções Digitais para Gastronomia
+        </p>
+        <div class="mt-4 px-4 py-1 bg-blue-500/10 border border-blue-500/20 rounded-full">
+            <span class="text-blue-400 text-[10px] font-bold uppercase tracking-[0.2em]">Protótipo Interativo</span>
+        </div>
+    </header>
+
+    <!-- Grid de Ações -->
+    <main class="relative z-10 w-full max-w-md">
+        
+        <!-- Delivery -->
+        <a href="https://operato-demonstracao.lovable.app/" target="_blank" class="action-button flex items-center justify-between w-full p-5 mb-4 transition-all duration-300 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 border border-white/20 bg-gradient-to-br from-orange-500 to-orange-600">
+            <div class="flex items-center gap-4">
+                <div class="p-3 bg-white/20 rounded-xl backdrop-blur-md text-white">
+                    <i data-lucide="bike" class="w-6 h-6"></i>
+                </div>
+                <div class="flex flex-col items-start">
+                    <span class="font-bold text-white text-lg leading-tight">Cardápio Delivery</span>
+                    <span class="text-white/80 text-xs font-medium uppercase tracking-wider">Pedidos Online</span>
+                </div>
+            </div>
+            <div class="bg-white/10 p-2 rounded-full">
+                <i data-lucide="external-link" class="w-4 h-4 text-white/60"></i>
+            </div>
+        </a>
+
+        <!-- Menu QR Code -->
+        <a href="https://operato-demonstracao.lovable.app/mesa" target="_blank" class="action-button flex items-center justify-between w-full p-5 mb-4 transition-all duration-300 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 border border-white/20 bg-gradient-to-br from-emerald-500 to-emerald-600">
+            <div class="flex items-center gap-4">
+                <div class="p-3 bg-white/20 rounded-xl backdrop-blur-md text-white">
+                    <i data-lucide="smartphone" class="w-6 h-6"></i>
+                </div>
+                <div class="flex flex-col items-start">
+                    <span class="font-bold text-white text-lg leading-tight">Menu QR Code</span>
+                    <span class="text-white/80 text-xs font-medium uppercase tracking-wider">Uso Local / Salão</span>
+                </div>
+            </div>
+            <div class="bg-white/10 p-2 rounded-full">
+                <i data-lucide="external-link" class="w-4 h-4 text-white/60"></i>
+            </div>
+        </a>
+
+        <!-- Reservas -->
+        <a href="https://operato-demonstracao.lovable.app/reservar" target="_blank" class="action-button flex items-center justify-between w-full p-5 mb-4 transition-all duration-300 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 border border-white/20 bg-gradient-to-br from-blue-500 to-blue-600">
+            <div class="flex items-center gap-4">
+                <div class="p-3 bg-white/20 rounded-xl backdrop-blur-md text-white">
+                    <i data-lucide="calendar-days" class="w-6 h-6"></i>
+                </div>
+                <div class="flex flex-col items-start">
+                    <span class="font-bold text-white text-lg leading-tight">Reserva de Mesas</span>
+                    <span class="text-white/80 text-xs font-medium uppercase tracking-wider">Agendamento Digital</span>
+                </div>
+            </div>
+            <div class="bg-white/10 p-2 rounded-full">
+                <i data-lucide="external-link" class="w-4 h-4 text-white/60"></i>
+            </div>
+        </a>
+
+        <!-- Separador de Contato -->
+        <div class="flex items-center gap-3 my-8 opacity-40">
+            <div class="h-px flex-1 bg-slate-500"></div>
+            <span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Fale Conosco</span>
+            <div class="h-px flex-1 bg-slate-500"></div>
+        </div>
+
+        <!-- Botões de Contato Rápido -->
+        <div class="grid grid-cols-2 gap-4">
+            <a href="https://wa.me/5583993939593" target="_blank" class="flex flex-col items-center gap-2 p-4 bg-slate-800/50 hover:bg-slate-800 rounded-2xl border border-white/5 transition-all active:scale-95">
+                <i data-lucide="message-circle" class="text-green-500 w-6 h-6"></i>
+                <span class="text-xs font-bold">WhatsApp</span>
+            </a>
+            <a href="https://instagram.com/brunowashington__" target="_blank" class="flex flex-col items-center gap-2 p-4 bg-slate-800/50 hover:bg-slate-800 rounded-2xl border border-white/5 transition-all active:scale-95">
+                <i data-lucide="instagram" class="text-pink-500 w-6 h-6"></i>
+                <span class="text-xs font-bold">Instagram</span>
+            </a>
+        </div>
+    </main>
+
+    <footer class="relative z-10 mt-16 flex flex-col items-center gap-2 opacity-30">
+        <div class="flex items-center gap-2">
+            <i data-lucide="utensils" class="w-3.5 h-3.5"></i>
+            <span class="text-[10px] font-bold uppercase tracking-widest">Operato Digital © 2026</span>
+        </div>
+    </footer>
+
+    <!-- Inicializar Ícones -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
